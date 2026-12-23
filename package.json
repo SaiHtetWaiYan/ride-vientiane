@@ -1,0 +1,28 @@
+{
+  "name": "ride-vientiane",
+  "private": true,
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.js",
+    "site": "vite build --base ./ --outDir site --emptyOutDir",
+    "phone": "vite build && vite preview --host --port 5200 --strictPort",
+    "fetch": "sh scripts/fetch-osm.sh",
+    "city": "node scripts/build-city.mjs"
+  },
+  "dependencies": {
+    "@fontsource/figtree": "^5.3.1",
+    "@fontsource/noto-sans-lao": "^5.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.5"
+  }
+}

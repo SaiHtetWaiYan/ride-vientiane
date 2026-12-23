@@ -6,7 +6,7 @@ Ride a bike through central Vientiane, Laos, in your browser. Start at Patuxai, 
 
 Free, with nothing to install. Works on computers and phones.
 
-[![Patuxai and Lane Xang Avenue in the game](preview.jpg)](https://saihtetwaiyan.github.io/ride-vientiane/)
+[![Patuxai and Lane Xang Avenue in the game](docs/preview.jpg)](https://saihtetwaiyan.github.io/ride-vientiane/)
 
 ## What you can do
 
@@ -76,4 +76,17 @@ The street layout and building outlines are from the map. Some landmarks were mo
 
 Links to every model and the full licence texts are on the [credits page](https://saihtetwaiyan.github.io/ride-vientiane/credits.html).
 
-This repository holds the finished game files that run the website.
+## Contribute
+
+Ideas, corrections and code are welcome. See [how to contribute](CONTRIBUTING.md) and [how the game works](docs/HOW-IT-WORKS.md).
+
+To run it on your computer (Node.js 22.12 or newer):
+
+```bash
+npm install
+npm run dev
+```
+
+## Licence
+
+The game's code is under the [MIT licence](LICENSE). The map data, 3D models, people, surfaces and fonts keep their own licences, listed under Credits. Names and signs of real places and organisations belong to their owners.
